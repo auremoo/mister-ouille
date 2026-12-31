@@ -1,5 +1,8 @@
 # Mister Ouille !!
 
+> Créé par Aurélien Moote - Moo - 2026. Logiciel libre (licence MIT) :
+> réutilisable à condition de conserver la mention de l'auteur.
+
 <img src="icons/icon-192.png" width="128" alt="Icône de Mister Ouille">
 
 [Jouer en ligne](https://auremoo.github.io/mister-ouille/)
@@ -18,3 +21,10 @@ La progression est enregistrée dans le navigateur.
 
 Mr. Oops!! est sorti sur iPhone fin 2011, édité par PONOS. Mister Ouille en reprend le principe (la grille, les flèches, l'esquive au doigt, le « HEY ! ») avec un code, des dessins et des niveaux originaux.
 C'est un hommage indépendant, sans lien avec PONOS.
+
+## Auteur & licence
+
+Créé par Aurélien Moote - Moo - 2026. Logiciel libre (licence MIT) :
+réutilisable à condition de conserver la mention de l'auteur.
+
+Voir [LICENSE](LICENSE), [NOTICE](NOTICE) et [AUTHORS](AUTHORS).
