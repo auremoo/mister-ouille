@@ -19,5 +19,6 @@
    "type": "image/png"
   }
  ],
- "orientation": "portrait"
+ "orientation": "portrait",
+ "description": "Jeu d'esquive inspiré du jeu mobile rétro Mr. Oops!!"
 }
